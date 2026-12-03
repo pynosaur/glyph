@@ -1,0 +1,5 @@
+name: glyph
+version: 0.1.0
+author: @spacemany2k38
+description: Inspect Unicode characters: code point, UTF-8 bytes, and name
+type: cli-tool
